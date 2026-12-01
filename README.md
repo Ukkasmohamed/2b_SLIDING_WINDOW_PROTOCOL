@@ -38,8 +38,7 @@ while True:
             i+=st
 ```
 ## OUPUT
-
-<img width="1100" height="987" alt="image" src="https://github.com/user-attachments/assets/d3fc694a-b1d3-4c2f-9785-32ddfa0965c2" />
+<img width="1046" height="1002" alt="image" src="https://github.com/user-attachments/assets/39b7b261-3cec-4928-af1f-4269c9861dd4" />
 
 ## RESULT
 Thus, python program to perform stop and wait protocol was successfully executed
